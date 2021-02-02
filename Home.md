@@ -16,3 +16,15 @@ I have faced issues with version incompatibility. As we are running on Google Co
 [Google Colaboratory](https://colab.research.google.com/drive/1lbo7TiPRbVd0cZaayEVssWxyG3zKjy0V#scrollTo=bdtcKjalmejU)
 
 [Github](https://github.com/Nithin46/KDM_ICP2)
+
+[Youtube Video](https://youtu.be/Ku_C-ff0UAc)
+
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/POS%20Tagging.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Tokens.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/NER.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Lemmatization.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Error1.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Error%202.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/botocore%20error.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Parsing.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Parsing%20Output.png)

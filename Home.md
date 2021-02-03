@@ -9,9 +9,7 @@ I had performed multiple operations like
 * Co-reference resolution
 * Parsing
 
-I have faced issues with version incompatibility. As we are running on Google Colaboratory, we don't have an option to downgrade to the older working image. When I was running the "spaCy" and "neuralcoref" to find Coreference resolution, I got the below error:
-
-/usr/lib/python3.6/importlib/_bootstrap.py:219: RuntimeWarning: spacy.tokens.span.Span size changed, may indicate binary incompatibility. Expected 72 from C header, got 80 from PyObject return f(*args, **kwds)
+I have faced issues with version incompatibility.
 
 [Google Colaboratory](https://colab.research.google.com/drive/1lbo7TiPRbVd0cZaayEVssWxyG3zKjy0V#scrollTo=bdtcKjalmejU)
 
@@ -20,11 +18,11 @@ I have faced issues with version incompatibility. As we are running on Google Co
 [Youtube Video](https://youtu.be/Ku_C-ff0UAc)
 
 ![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/POS%20Tagging.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Tokens.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/NER.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/NER1.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/NER2.png)
 ![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Lemmatization.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Error1.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Error%202.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/botocore%20error.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Resolution.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Coreference%20Resolution%20Output.png)
 ![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Parsing.png)
-![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Parsing%20Output.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/Parsing%20op.png)
+![](https://github.com/Nithin46/KDM_ICP2/blob/main/Documents/PatternParsing.png)
